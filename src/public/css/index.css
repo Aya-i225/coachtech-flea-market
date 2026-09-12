@@ -1,0 +1,65 @@
+.tab {
+    height: 70px;
+    padding-left: 130px;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    border-bottom: 1px solid #ccc;
+}
+
+.tab__item {
+    color: #000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.tab__item--active {
+    color: #ff5555;
+}
+
+.item-list {
+    margin-top: 76px;
+    padding-left: 69px;
+    display: grid;
+    grid-template-columns: repeat(3, 290px);
+    column-gap: 72px;
+    row-gap: 50px;
+}
+
+.item-list > a {
+    color: #000;
+    text-decoration: none;
+}
+
+.item-card {
+    width: 290px;
+    position: relative;
+}
+
+.item-card__image {
+    width: 290px;
+    height: 290px;
+    overflow: hidden;
+}
+
+.item-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.item-card p {
+    margin: 5px 0 0;
+    font-size: 16px;
+}
+
+.sold {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    padding: 5px 12px;
+    background: #ff5555;
+    color: #fff;
+    font-weight: bold;
+}

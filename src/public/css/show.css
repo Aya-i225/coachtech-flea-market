@@ -1,0 +1,253 @@
+.item-detail {
+    width: 100%;
+    max-width: 1512px;
+    margin: 95px auto 100px;
+    padding: 0 66px 0 69px;
+    display: grid;
+    grid-template-columns: 600px 570px;
+    column-gap: 87px;
+    align-items: start;
+    box-sizing: border-box;
+}
+
+
+/* 商品画像 */
+.item-detail__image {
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.item-detail__image img {
+    width: 510px;
+    height: 510px;
+    object-fit: cover;
+}
+
+
+/* 右側全体 */
+.item-detail__content {
+    width: 570px;
+}
+
+
+/* 商品名・ブランド・価格 */
+.item-detail__heading {
+    width: 100%;
+}
+
+.item-detail__heading h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.item-detail__heading p {
+    margin: 8px 0;
+}
+
+.item-detail__heading p:last-child {
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+
+/* いいね・コメント数 */
+.item-detail__actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.item-detail__like,
+.item-detail__comment-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item-detail__like form {
+    margin: 0;
+}
+
+.item-detail__like button {
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.item-detail__like img,
+.item-detail__comment-count img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.item-detail__like span,
+.item-detail__comment-count span {
+    font-size: 14px;
+}
+
+
+/* 購入・Sold */
+.item-detail__purchase {
+    width: 100%;
+    height: 56px;
+    margin: 20px 0 35px;
+}
+
+.item-detail__purchase a,
+.item-detail__purchase>span {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    background: #ff5555;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* 商品説明 */
+.item-detail__description {
+    margin-bottom: 40px;
+}
+
+.item-detail__description h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.item-detail__description p {
+    line-height: 1.6;
+}
+
+
+/* 商品情報 */
+.item-detail__information {
+    margin-bottom: 40px;
+}
+
+.item-detail__information h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.item-detail__info-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.item-detail__info-label {
+    min-width: 120px;
+    font-weight: bold;
+}
+
+.item-detail__categories {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.item-detail__category {
+    padding: 5px 16px;
+    background: #d9d9d9;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* コメント一覧 */
+.item-detail__comments {
+    width: 100%;
+}
+
+.comment__title {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.comment-list__item {
+    margin-bottom: 25px;
+}
+
+.comment-list__user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.comment-list__user p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.comment-list__icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #d9d9d9;
+}
+
+.comment-list__icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.comment-list__text {
+    padding: 10px 15px;
+    background: #e5e5e5;
+    border-radius: 4px;
+}
+
+
+/* コメントフォーム */
+.comment-form {
+    margin-top: 30px;
+}
+
+.comment-form__label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.comment-form__textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    border: 1px solid #777;
+    resize: none;
+    box-sizing: border-box;
+}
+
+.comment-form__error {
+    margin: 5px 0;
+    color: #ff5555;
+}
+
+.comment-form__button {
+    width: 100%;
+    height: 50px;
+    margin-top: 15px;
+    border: none;
+    background: #ff5555;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}

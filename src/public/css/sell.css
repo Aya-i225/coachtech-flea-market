@@ -1,0 +1,149 @@
+.sell-form {
+    width: 680px;
+    margin: 60px auto 100px;
+}
+
+.sell-form h1 {
+    margin: 0 0 40px;
+    text-align: center;
+    font-size: 28px;
+}
+
+.sell-form__section {
+    margin-bottom: 40px;
+}
+
+.sell-form__section-title {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #aaa;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.sell-form__image {
+    margin-bottom: 40px;
+}
+
+.sell-form__image-label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.sell-form__image-box {
+    height: 150px;
+    border: 1px dashed #aaa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sell-form__image-box input {
+    display: none;
+}
+
+.sell-form__image-button {
+    padding: 8px 18px;
+    border: 2px solid #ff5555;
+    border-radius: 8px;
+    color: #ff5555;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sell-form__categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.sell-form__category input {
+    display: none;
+}
+
+.sell-form__category span {
+    display: inline-block;
+    padding: 6px 15px;
+    border: 1px solid #ff5555;
+    border-radius: 20px;
+    color: #ff5555;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.sell-form__category input:checked+span {
+    background: #ff5555;
+    color: #fff;
+}
+
+.sell-form__select {
+    width: 100%;
+    height: 45px;
+    padding: 0 10px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+.sell-form__group {
+    margin-bottom: 25px;
+}
+
+.sell-form__group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.sell-form__group input,
+.sell-form__group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.sell-form__group input {
+    height: 45px;
+}
+
+.sell-form__group textarea {
+    height: 120px;
+    resize: none;
+}
+
+.sell-form__error {
+    margin: 5px 0 0;
+    color: #ff5555;
+    font-size: 14px;
+}
+
+.sell-form__price {
+    position: relative;
+}
+
+.sell-form__price::before {
+    content: "¥";
+    position: absolute;
+    left: 12px;
+    top: 38px;
+    font-size: 16px;
+}
+
+.sell-form__price input {
+    padding-left: 30px;
+}
+
+.sell-form__button {
+    width: 100%;
+    height: 50px;
+    margin-top: 35px;
+    border: none;
+    background: #ff5555;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
