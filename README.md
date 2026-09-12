@@ -75,19 +75,13 @@ DB_PASSWORD=laravel_pass
 php artisan key:generate
 ```
 
-6. マイグレーションを実行
+6. 初回環境構築時にマイグレーション・シーディングを実行
 
 ```bash
-php artisan migrate
+php artisan migrate:fresh --seed
 ```
 
-7. シーディングを実行
-
-```bash
-php artisan db:seed
-```
-
-8. ストレージのシンボリックリンクを作成
+7. ストレージのシンボリックリンクを作成
 
 ```bash
 php artisan storage:link
